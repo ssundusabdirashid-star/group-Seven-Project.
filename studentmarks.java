@@ -2,10 +2,13 @@
 import java.util.Scanner;
 public class studentmarks {
     public static void main(String[] args) {
+
         Scanner input = new Scanner(System.in);
+
         String[] name = {
                 "luul", "Halima", "Sundus", "Ayaan"
         };
+
 
         int[][] marks = {
                 {90, 80, 60},
@@ -13,6 +16,9 @@ public class studentmarks {
                 {60, 56, 77},
                 {30, 20, 99}
         };
+
+
+
         // HALIMA SICIID CIISE
         int highest = 0;
         int lowest = 0;
@@ -23,6 +29,7 @@ public class studentmarks {
 
         for (int i = 0; i < name.length; i++) {
             total = 0;
+
             for (int j = 0; j < marks[i].length; j++) {
                 total = total + marks[i][j];
             }
@@ -32,17 +39,25 @@ public class studentmarks {
             char grade;
             if (average >= 90) {
                 grade = 'A';
+
             } else if (average >= 80) {
                 grade = 'B';
+
             } else if (average >= 70) {
                 grade = 'C';
+
             } else if (average >= 60) {
                 grade = 'D';
+
             } else if (average >= 50) {
                 grade = 'E';
+
             } else {
                 grade = 'F';
             }
+
+
+
             // AYAN MAHMUD AHMED
             System.out.println("Name: " + name[i]);
             System.out.println("marks: " + java.util.Arrays.toString(marks[i]));
@@ -68,14 +83,16 @@ public class studentmarks {
         System.out.println("Highest total: " + name[highest] + " = " + highesttotal);
         System.out.println("Lowest total: " + name[lowest] + " = " + lowesttotal);
         System.out.println("Class average: " + clasaverage);
-    
+
+
+
     // SUNDUS ABDIRASHID YUUSUF
-    // seach student
+
         System.out.println("enter student name");
 
     String searchName = input.nextLine();
 
-    boolean kamida = false;
+    boolean kamida= false;
 
         for(int i = 0;i<name.length;i++) {
         if (name[i].equals(searchName)) {
@@ -86,29 +103,15 @@ public class studentmarks {
 
         }
     }
-            if(kamida ==false) {
-        System.out.println(" Ardygan kuma jiro listiga");
+            if (kamida ==true) {
+        System.out.println(" Ardygan wuu ku jiro listiga");
     }
+        else {
+            System.out.println("ardygan kuma jiro listiga");
+        }
 }
 
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
