@@ -22,7 +22,7 @@ public class studentmarks {
         int total = 0;
 
         for (int i = 0; i < name.length; i++) {
-          total = 0;
+            total = 0;
             for (int j = 0; j < marks[i].length; j++) {
                 total = total + marks[i][j];
             }
@@ -43,7 +43,7 @@ public class studentmarks {
             } else {
                 grade = 'F';
             }
-           // AYAN MAHMUD AHMED
+            // AYAN MAHMUD AHMED
             System.out.println("Name: " + name[i]);
             System.out.println("marks: " + java.util.Arrays.toString(marks[i]));
             System.out.println("Total: " + total);
@@ -61,35 +61,54 @@ public class studentmarks {
                 lowest = i;
 
             }
-
-
-            double clasaverage = (double) classtotal / name.length;
-
-            System.out.println("Highest total: " + name[highest] + " = " + highesttotal);
-            System.out.println("Lowest total: " + name[lowest] + " = " + lowesttotal);
-            System.out.println("Class average: " + clasaverage);
         }
-     // SUNDUS ABDIRASHID YUUSUF
+
+        double clasaverage = (double) classtotal / name.length;
+
+        System.out.println("Highest total: " + name[highest] + " = " + highesttotal);
+        System.out.println("Lowest total: " + name[lowest] + " = " + lowesttotal);
+        System.out.println("Class average: " + clasaverage);
+    
+    // SUNDUS ABDIRASHID YUUSUF
+    // seach student
         System.out.println("enter student name");
 
-        String searchName = input.nextLine();
+    String searchName = input.nextLine();
 
-        boolean kamida = false;
+    boolean kamida = false;
 
-        for (int i = 0; i < name.length; i++) {
-            if (name[i].equals(searchName)) {
+        for(int i = 0;i<name.length;i++) {
+        if (name[i].equals(searchName)) {
+            System.out.println("Name: " + name[i]);
+            kamida = true;
+            break;
 
-                System.out.println("Name: " + name[i]);
-                kamida= true;
-                break;
-            }
 
-        }
-            if (kamida == false) {
-                System.out.println(" Ardygan kuma jiro listiga");
-            }
         }
     }
+            if(kamida ==false) {
+        System.out.println(" Ardygan kuma jiro listiga");
+    }
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
