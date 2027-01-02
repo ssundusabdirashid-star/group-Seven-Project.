@@ -22,7 +22,7 @@ public class studentmarks {
         int total = 0;
 
         for (int i = 0; i < name.length; i++) {
-
+          total = 0;
             for (int j = 0; j < marks[i].length; j++) {
                 total = total + marks[i][j];
             }
