@@ -94,24 +94,41 @@ public class studentmarks {
 
     boolean kamida= false;
 
-        for(int i = 0;i<name.length;i++) {
+        for(int i = 0; i<name.length;i++) {
         if (name[i].equals(searchName)) {
+            kamida= true;
             System.out.println("Name: " + name[i]);
-            kamida = true;
             break;
 
 
         }
     }
-            if (kamida ==true) {
-        System.out.println(" Ardygan wuu ku jiro listiga");
-    }
+        if (kamida == true) {
+            System.out.println(" Ardygan wuu ku jira listiga");
+        }
         else {
             System.out.println("ardygan kuma jiro listiga");
         }
 }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
